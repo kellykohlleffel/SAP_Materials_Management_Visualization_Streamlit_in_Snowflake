@@ -41,7 +41,7 @@ This Streamlit in Snowflake application provides a visual analytics dashboard fo
 ## Streamlit Application Code
 The following code creates the complete dashboard. Copy this entire code block into your Streamlit in Snowflake application:
 
-```
+```python
 # SAP Material Management Dashboard
 # A Streamlit in Snowflake application that visualizes SAP MAKT table data
 # Features: Language distribution, material type analysis, and summary metrics
